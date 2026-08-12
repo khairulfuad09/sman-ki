@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah - SMAN 1 Karang Intan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo & Nama Sekolah -->
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-900 font-bold text-xl shadow">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-lg leading-tight block">SMAN 1 Karang Intan</span>
+                    <span class="text-xs text-blue-200 block">UNGGUL & BERAKHLAK</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-blue-200 transition">Beranda</a>
+                <a href="profil.html" class="text-blue-200 font-bold border-b-2 border-blue-200 pb-1">Profil</a>
+                <a href="struktur.html" class="hover:text-blue-200 transition">Struktur Organisasi</a>
+                <a href="akademik.html" class="hover:text-blue-200 transition">Akademik</a>
+                <a href="berita.html" class="hover:text-blue-200 transition">Berita</a>
+                <a href="kontak.html" class="hover:text-blue-200 transition">Kontak</a>
+            </nav>
+
+            <!-- Tombol PPDB -->
+            <a href="ppdb.html" class="hidden sm:inline-block bg-white text-blue-900 hover:bg-blue-50 font-semibold px-4 py-2 rounded-lg text-sm transition shadow">
+                PPDB 2026
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Banner / Header Halaman -->
+    <section class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-12 px-4">
+        <div class="container mx-auto max-w-5xl text-center md:text-left">
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-2">Profil Sekolah</h1>
+            <p class="text-blue-100 text-sm md:text-base">Mengenal sejarah, visi & misi, serta keunggulan sarana dan prasarana SMAN 1 Karang Intan.</p>
+        </div>
+    </section>
+
+    <!-- Konten Utama Profil -->
+    <main class="container mx-auto max-w-5xl px-4 py-12 space-y-16 flex-grow">
+
+        <!-- 1. Sejarah & Kata Sambutan -->
+        <section id="sejarah" class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                <div class="md:col-span-1 text-center bg-blue-50 p-6 rounded-xl border border-blue-100">
+                    <div class="w-36 h-36 bg-blue-200 rounded-full mx-auto mb-4 flex items-center justify-center text-blue-600 text-5xl shadow-inner">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-blue-900">[Nama Kepala Sekolah]</h3>
+                    <p class="text-xs text-blue-600 font-medium">Kepala SMAN 1 Karang Intan</p>
+                </div>
+                
+                <div class="md:col-span-2 space-y-4">
+                    <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2">Sejarah & Sambutan</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        [Isi teks sambutan Kepala Sekolah atau ringkasan sejarah berdirinya sekolah di sini. Anda bisa menjelaskan kapan sekolah ini didirikan, latar belakang pembentukannya, serta perkembangan signifikan yang telah dicapai hingga saat ini.]
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        [Paragraf tambahan untuk memperjelas komitmen sekolah dalam membimbing siswa-siswi mencapai prestasi akademis maupun non-akademis.]
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Visi & Misi -->
+        <section id="visi-misi" class="bg-blue-900 text-white p-8 rounded-2xl shadow-md">
+            <div class="text-center max-w-3xl mx-auto mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">Visi & Misi</h2>
+                <div class="w-16 h-1 bg-blue-400 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Visi -->
+                <div class="bg-blue-800/60 p-6 rounded-xl border border-blue-700/50">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i class="fa-solid fa-eye text-blue-300 text-2xl"></i>
+                        <h3 class="text-xl font-bold">Visi Sekolah</h3>
+                    </div>
+                    <p class="text-blue-100 text-sm leading-relaxed italic">
+                        "[Isi Visi Sekolah di sini. Contoh: Menjadi lembaga pendidikan unggul yang menghasilkan lulusan berprestasi, berkarakter mulia, dan berwawasan lingkungan pada tahun 2030.]"
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div class="bg-blue-800/60 p-6 rounded-xl border border-blue-700/50">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i class="fa-solid fa-list-check text-blue-300 text-2xl"></i>
+                        <h3 class="text-xl font-bold">Misi Sekolah</h3>
+                    </div>
+                    <ul class="text-blue-100 text-sm space-y-2 list-disc list-inside leading-relaxed">
+                        <li>[Isi Poin Misi Pertama]</li>
+                        <li>[Isi Poin Misi Kedua]</li>
+                        <li>[Isi Poin Misi Ketiga]</li>
+                        <li>[Isi Poin Misi Keempat]</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Identitas & Data Singkat Sekolah -->
+        <section id="identitas" class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+            <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-6">Identitas Sekolah</h2>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs md:text-sm">
+                <div class="flex border-b border-slate-100 pb-2">
+                    <span class="w-40 font-semibold text-slate-500">NPSN</span>
+                    <span class="text-slate-800 font-bold">: [Isi NPSN]</span>
+                </div>
+                <div class="flex border-b border-slate-100 pb-2">
+                    <span class="w-40 font-semibold text-slate-500">Status Akreditasi</span>
+                    <span class="text-slate-800 font-bold">: Terakreditasi A</span>
+                </div>
+                <div class="flex border-b border-slate-100 pb-2">
+                    <span class="w-40 font-semibold text-slate-500">Bentuk Pendidikan</span>
+                    <span class="text-slate-800 font-bold">: SMA / Negeri</span>
+                </div>
+                <div class="flex border-b border-slate-100 pb-2">
+                    <span class="w-40 font-semibold text-slate-500">Status Kepemilikan</span>
+                    <span class="text-slate-800 font-bold">: Pemerintah Daerah</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Fasilitas Utama -->
+        <section id="fasilitas" class="bg-blue-50 p-8 rounded-2xl border border-blue-100">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-blue-900">Fasilitas Utama</h2>
+                <p class="text-slate-600 text-sm mt-1">Sarana dan prasarana pendukung kegiatan pembelajaran.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 text-center">
+                    <i class="fa-solid fa-flask text-blue-600 text-2xl mb-2"></i>
+                    <h4 class="font-bold text-sm text-blue-900">[Fasilitas 1]</h4>
+                    <p class="text-[11px] text-slate-500 mt-1">[Lab IPA / Laboratorium Sains]</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 text-center">
+                    <i class="fa-solid fa-desktop text-blue-600 text-2xl mb-2"></i>
+                    <h4 class="font-bold text-sm text-blue-900">[Fasilitas 2]</h4>
+                    <p class="text-[11px] text-slate-500 mt-1">[Lab Komputer & Digital]</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 text-center">
+                    <i class="fa-solid fa-book text-blue-600 text-2xl mb-2"></i>
+                    <h4 class="font-bold text-sm text-blue-900">[Fasilitas 3]</h4>
+                    <p class="text-[11px] text-slate-500 mt-1">[Perpustakaan & E-Book]</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 text-center">
+                    <i class="fa-solid fa-futbol text-blue-600 text-2xl mb-2"></i>
+                    <h4 class="font-bold text-sm text-blue-900">[Fasilitas 4]</h4>
+                    <p class="text-[11px] text-slate-500 mt-1">[Lapangan Olahraga Multi-fungsi]</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-blue-100 mt-auto pt-10 pb-6">
+        <div class="container mx-auto px-4 max-w-5xl grid md:grid-cols-3 gap-8 pb-8 border-b border-blue-900">
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">SMA Negeri 1 Karang Intan</h3>
+                <p class="text-xs text-blue-200 leading-relaxed">
+                    [Isi Alamat Sekolah di sini]<br>
+                    [Kota / Kabupaten, Provinsi]
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Hubungi Kami</h3>
+                <ul class="text-xs space-y-2">
+                    <li><i class="fa-solid fa-phone mr-2 text-blue-400"></i> [Nomor Telepon]</li>
+                    <li><i class="fa-solid fa-envelope mr-2 text-blue-400"></i> [Email Resmi]</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Ikuti Kami</h3>
+                <div class="flex space-x-3 text-lg">
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-blue-400 pt-6">
+            &copy; 2026 SMAN 1 Karang Intan. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

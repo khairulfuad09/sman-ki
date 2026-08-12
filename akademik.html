@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akademik & Ekstrakurikuler - SMAN 1 Karang Intan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo & Nama Sekolah -->
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-900 font-bold text-xl shadow">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-lg leading-tight block">SMAN 1 Karang Intan</span>
+                    <span class="text-xs text-blue-200 block">UNGGUL & BERAKHLAK</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-blue-200 transition">Beranda</a>
+                <a href="profil.html" class="hover:text-blue-200 transition">Profil</a>
+                <a href="struktur.html" class="hover:text-blue-200 transition">Struktur Organisasi</a>
+                <a href="akademik.html" class="text-blue-200 font-bold border-b-2 border-blue-200 pb-1">Akademik</a>
+                <a href="berita.html" class="hover:text-blue-200 transition">Berita</a>
+                <a href="kontak.html" class="hover:text-blue-200 transition">Kontak</a>
+            </nav>
+
+            <!-- Tombol PPDB -->
+            <a href="ppdb.html" class="hidden sm:inline-block bg-white text-blue-900 hover:bg-blue-50 font-semibold px-4 py-2 rounded-lg text-sm transition shadow">
+                PPDB 2026
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Banner / Header Halaman -->
+    <section class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-12 px-4">
+        <div class="container mx-auto max-w-5xl text-center md:text-left">
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-2">Akademik & Kesiswaan</h1>
+            <p class="text-blue-100 text-sm md:text-base">Sistem kurikulum pembelajaran modern dan pengembangan minat bakat siswa.</p>
+        </div>
+    </section>
+
+    <!-- Konten Utama Akademik -->
+    <main class="container mx-auto max-w-5xl px-4 py-12 space-y-16 flex-grow">
+
+        <!-- SECTION 1: KURIKULUM & SISTEM PEMBELAJARAN -->
+        <section id="kurikulum" class="space-y-8">
+            <div class="border-b border-slate-200 pb-4">
+                <h2 class="text-2xl font-bold text-blue-900">Kurikulum Pembelajaran</h2>
+                <p class="text-slate-600 text-sm mt-1">Sistem akademis yang dirancang untuk membangun kompetensi global.</p>
+            </div>
+
+            <!-- Deskripsi Kurikulum Utama -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 grid md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2 space-y-4">
+                    <span class="bg-blue-100 text-blue-900 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider">Sistem Pendidikan</span>
+                    <h3 class="text-xl font-bold text-blue-900">[Nama Kurikulum, misal: Kurikulum Merdeka]</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        [Isi penjelasan mengenai kurikulum yang diterapkan di sekolah. Jelaskan fokus pembelajaran, pendekatan interaktif, pengembangan karakter, serta proyek penguatan profil siswa.]
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        [Paragraf tambahan terkait penggunaan teknologi pembelajaran digital, modul laboratorium, atau program literasi.]
+                    </p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-100 space-y-4">
+                    <h4 class="font-bold text-blue-900 text-sm border-b border-blue-200 pb-2">Informasi Jam Belajar</h4>
+                    <ul class="text-xs space-y-3 text-slate-700">
+                        <li class="flex justify-between">
+                            <span class="font-medium">Senin - Kamis:</span>
+                            <span class="text-blue-900 font-bold">[07.00 - 15.30 WITA]</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Jumat:</span>
+                            <span class="text-blue-900 font-bold">[07.00 - 11.30 WITA]</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Kegiatan Ekskul:</span>
+                            <span class="text-blue-900 font-bold">[Sore / Sabtu]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Program Pilihan / Konsentrasi Pembelajaran -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Program 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h4 class="font-bold text-blue-900 mb-2">[Fokus Saintek / MIPA]</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        [Deskripsi singkat penekanan pembelajaran di bidang matematika, sains dasar, penelitian, dan riset laboratorium.]
+                    </p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h4 class="font-bold text-blue-900 mb-2">[Fokus Soshum / IPS]</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        [Deskripsi singkat penekanan pembelajaran ilmu sosial, ekonomi, geografi, sosiologi, dan analisis publik.]
+                    </p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-4">
+                        <i class="fa-solid fa-language"></i>
+                    </div>
+                    <h4 class="font-bold text-blue-900 mb-2">[Program Bahasa & Budaya]</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        [Deskripsi singkat keunggulan pembelajaran bahasa asing, komunikasi publik, sastra, dan diplomasi budaya.]
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: EKSTRAKURIKULER (ESKUL) -->
+        <section id="eskul" class="space-y-8">
+            <div class="border-b border-slate-200 pb-4 flex flex-col md:flex-row md:items-end justify-between gap-2">
+                <div>
+                    <h2 class="text-2xl font-bold text-blue-900">Ekstrakurikuler (Eskul)</h2>
+                    <p class="text-slate-600 text-sm mt-1">Wadah pengembangan bakat, minat, dan kepemimpinan siswa.</p>
+                </div>
+                <!-- Tag Kategori -->
+                <div class="flex flex-wrap gap-2 text-xs">
+                    <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full font-medium">Kepemimpinan</span>
+                    <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full font-medium">Olahraga</span>
+                    <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full font-medium">Seni & Budaya</span>
+                    <span class="bg-blue-100 text-blue-900 px-3 py-1 rounded-full font-medium">Sains & TIK</span>
+                </div>
+            </div>
+
+            <!-- Katalog Eskul Grid -->
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+                <!-- Eskul 1: Pramuka / Paskibra -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-campground"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-blue-100 text-blue-800 px-2 py-0.5 rounded font-semibold uppercase">Kepemimpinan</span>
+                        <h4 class="font-bold text-blue-900 text-base">[Pramuka / Paskibra]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat kegiatan eskul kepemimpinan, latihan kedisiplinan, dan kegiatan ketangkasan luar ruangan.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eskul 2: Olahraga -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-basketball"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-semibold uppercase">Olahraga</span>
+                        <h4 class="font-bold text-blue-900 text-base">[Basket / Futsal / Voli]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat kegiatan eskul olahraga, pembinaan kerja sama tim, serta persiapan kompetisi antarsekolah.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eskul 3: Sains / KTR -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-purple-100 text-purple-800 px-2 py-0.5 rounded font-semibold uppercase">Sains & TIK</span>
+                        <h4 class="font-bold text-blue-900 text-base">[KIR / Club Coding / Robotik]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat kegiatan riset ilmiah remaja, pengembangan proyek teknologi digital, dan olimpiade sains.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eskul 4: Seni / Musik -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded font-semibold uppercase">Seni & Budaya</span>
+                        <h4 class="font-bold text-blue-900 text-base">[Seni Musik / Paduan Suara]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat pengembangan seni vokal, instrumen musik, band sekolah, dan pertunjukan seni budaya.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eskul 5: Keagamaan / PMR -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-hand-holding-medical"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-rose-100 text-rose-800 px-2 py-0.5 rounded font-semibold uppercase">Kemanusiaan</span>
+                        <h4 class="font-bold text-blue-900 text-base">[PMR / Rohis]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat kegiatan pelatihan pertolongan pertama, aksi kemanusiaan, serta pendalaman karakter spiritual.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eskul 6: Media / Jurnalistik -->
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+                    <div class="bg-blue-900 text-white h-24 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-camera font-bold"></i>
+                    </div>
+                    <div class="p-5 space-y-2">
+                        <span class="text-[10px] bg-cyan-100 text-cyan-800 px-2 py-0.5 rounded font-semibold uppercase">Media</span>
+                        <h4 class="font-bold text-blue-900 text-base">[Jurnalistik & Fotografi]</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            [Deskripsi singkat kegiatan liputan berita sekolah, fotografi, videografi, dan pengelolaan majalah dinding/digital.]
+                        </p>
+                        <div class="pt-2 text-[11px] text-slate-400 border-t border-slate-100 flex justify-between">
+                            <span><i class="fa-regular fa-clock mr-1"></i> [Jadwal Latihan]</span>
+                            <span><i class="fa-solid fa-user-check mr-1"></i> [Pembina]</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-blue-100 mt-auto pt-10 pb-6">
+        <div class="container mx-auto px-4 max-w-5xl grid md:grid-cols-3 gap-8 pb-8 border-b border-blue-900">
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">SMA Negeri 1 Karang Intan</h3>
+                <p class="text-xs text-blue-200 leading-relaxed">
+                    [Isi Alamat Sekolah di sini]<br>
+                    [Kota / Kabupaten, Provinsi]
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Hubungi Kami</h3>
+                <ul class="text-xs space-y-2">
+                    <li><i class="fa-solid fa-phone mr-2 text-blue-400"></i> [Nomor Telepon]</li>
+                    <li><i class="fa-solid fa-envelope mr-2 text-blue-400"></i> [Email Resmi]</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Ikuti Kami</h3>
+                <div class="flex space-x-3 text-lg">
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-blue-400 pt-6">
+            &copy; 2026 SMAN 1 Karang Intan. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

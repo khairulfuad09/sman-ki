@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Organisasi - SMAN 1 Karang Intan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo & Nama Sekolah -->
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-900 font-bold text-xl shadow">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-lg leading-tight block">SMAN 1 Karang Intan</span>
+                    <span class="text-xs text-blue-200 block">UNGGUL & BERAKHLAK</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-blue-200 transition">Beranda</a>
+                <a href="profil.html" class="hover:text-blue-200 transition">Profil</a>
+                <a href="struktur.html" class="text-blue-200 font-bold border-b-2 border-blue-200 pb-1">Struktur Organisasi</a>
+                <a href="akademik.html" class="hover:text-blue-200 transition">Akademik</a>
+                <a href="berita.html" class="hover:text-blue-200 transition">Berita</a>
+                <a href="kontak.html" class="hover:text-blue-200 transition">Kontak</a>
+            </nav>
+
+            <!-- Tombol PPDB -->
+            <a href="ppdb.html" class="hidden sm:inline-block bg-white text-blue-900 hover:bg-blue-50 font-semibold px-4 py-2 rounded-lg text-sm transition shadow">
+                PPDB 2026
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-12 px-4">
+        <div class="container mx-auto max-w-5xl text-center md:text-left">
+            <h1 class="text-3xl md:text-4xl font-extrabold mb-2">Struktur Organisasi</h1>
+            <p class="text-blue-100 text-sm md:text-base">Susunan kepemimpinan, pimpinan satuan pendidikan, dan pengelola SMAN 1 Karang Intan.</p>
+        </div>
+    </section>
+
+    <!-- Konten Utama Struktur -->
+    <main class="container mx-auto max-w-5xl px-4 py-12 space-y-12 flex-grow">
+
+        <!-- LEVEL 1: Kepala Sekolah -->
+        <div class="flex justify-center">
+            <div class="bg-white p-6 rounded-2xl shadow-md border-2 border-blue-900 text-center w-full max-w-sm">
+                <div class="w-28 h-28 bg-blue-100 rounded-full mx-auto mb-3 flex items-center justify-center text-blue-900 text-4xl border border-blue-200">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <span class="bg-blue-900 text-white text-[10px] px-3 py-1 rounded-full uppercase font-bold tracking-wide">Kepala Sekolah</span>
+                <h3 class="font-bold text-lg text-blue-900 mt-2">[Nama Kepala Sekolah]</h3>
+                <p class="text-xs text-slate-500">NIP. [1980xxxxxxxxxxxx]</p>
+            </div>
+        </div>
+
+        <div class="w-0.5 h-8 bg-blue-300 mx-auto"></div>
+
+        <!-- LEVEL 2: Komite & Kepala TU -->
+        <div class="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+            <!-- Komite Sekolah -->
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 text-center">
+                <div class="w-20 h-20 bg-blue-50 rounded-full mx-auto mb-3 flex items-center justify-center text-blue-800 text-2xl">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <span class="bg-blue-100 text-blue-900 text-[10px] px-2.5 py-0.5 rounded font-semibold uppercase">Komite Sekolah</span>
+                <h4 class="font-bold text-blue-900 text-sm mt-2">[Nama Ketua Komite]</h4>
+            </div>
+
+            <!-- Kepala Tata Usaha -->
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 text-center">
+                <div class="w-20 h-20 bg-blue-50 rounded-full mx-auto mb-3 flex items-center justify-center text-blue-800 text-2xl">
+                    <i class="fa-solid fa-id-card"></i>
+                </div>
+                <span class="bg-blue-100 text-blue-900 text-[10px] px-2.5 py-0.5 rounded font-semibold uppercase">Kepala Tata Usaha</span>
+                <h4 class="font-bold text-blue-900 text-sm mt-2">[Nama Kepala TU]</h4>
+            </div>
+        </div>
+
+        <div class="w-0.5 h-8 bg-blue-300 mx-auto"></div>
+
+        <!-- LEVEL 3: Wakil Kepala Sekolah (Wakaka) -->
+        <section class="space-y-4">
+            <h2 class="text-center font-bold text-blue-900 text-xl">Wakil Kepala Sekolah</h2>
+            <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+                
+                <!-- Wakasek Kurikulum -->
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-800 rounded-full mx-auto mb-2 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <span class="text-[10px] bg-blue-50 text-blue-800 px-2 py-0.5 rounded font-bold">Waka Kurikulum</span>
+                    <h5 class="font-bold text-blue-900 text-xs mt-2">[Nama Wakasek]</h5>
+                </div>
+
+                <!-- Wakasek Kesiswaan -->
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-800 rounded-full mx-auto mb-2 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <span class="text-[10px] bg-blue-50 text-blue-800 px-2 py-0.5 rounded font-bold">Waka Kesiswaan</span>
+                    <h5 class="font-bold text-blue-900 text-xs mt-2">[Nama Wakasek]</h5>
+                </div>
+
+                <!-- Wakasek Sarpras -->
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-800 rounded-full mx-auto mb-2 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <span class="text-[10px] bg-blue-50 text-blue-800 px-2 py-0.5 rounded font-bold">Waka Sarpras</span>
+                    <h5 class="font-bold text-blue-900 text-xs mt-2">[Nama Wakasek]</h5>
+                </div>
+
+                <!-- Wakasek Humas -->
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200 text-center">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-800 rounded-full mx-auto mb-2 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <span class="text-[10px] bg-blue-50 text-blue-800 px-2 py-0.5 rounded font-bold">Waka Humas</span>
+                    <h5 class="font-bold text-blue-900 text-xs mt-2">[Nama Wakasek]</h5>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-blue-100 mt-auto pt-10 pb-6">
+        <div class="container mx-auto px-4 max-w-5xl grid md:grid-cols-3 gap-8 pb-8 border-b border-blue-900">
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">SMA Negeri 1 Karang Intan</h3>
+                <p class="text-xs text-blue-200 leading-relaxed">
+                    [Isi Alamat Sekolah di sini]<br>
+                    [Kota / Kabupaten, Provinsi]
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Hubungi Kami</h3>
+                <ul class="text-xs space-y-2">
+                    <li><i class="fa-solid fa-phone mr-2 text-blue-400"></i> [Nomor Telepon]</li>
+                    <li><i class="fa-solid fa-envelope mr-2 text-blue-400"></i> [Email Resmi]</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Ikuti Kami</h3>
+                <div class="flex space-x-3 text-lg">
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-blue-400 pt-6">
+            &copy; 2026 SMAN 1 Karang Intan. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
