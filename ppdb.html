@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPDB 2026 - SMAN 1 Karang Intan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-blue-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo & Nama Sekolah -->
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-900 font-bold text-xl shadow">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-lg leading-tight block">SMAN 1 KARANG INTAN</span>
+                    <span class="text-xs text-blue-200 block">Menuju Masa Depan yang Cerah</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-blue-200 transition">Beranda</a>
+                <a href="profil.html" class="hover:text-blue-200 transition">Profil</a>
+                <a href="struktur.html" class="hover:text-blue-200 transition">Struktur Organisasi</a>
+                <a href="akademik.html" class="hover:text-blue-200 transition">Akademik</a>
+                <a href="berita.html" class="hover:text-blue-200 transition">Berita</a>
+                <a href="kontak.html" class="hover:text-blue-200 transition">Kontak</a>
+            </nav>
+
+            <!-- Tombol PPDB Active -->
+            <a href="ppdb.html" class="hidden sm:inline-block bg-blue-100 text-blue-900 font-bold px-4 py-2 rounded-lg text-sm shadow">
+                PPDB 2026
+            </a>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700 text-white py-12 px-4">
+        <div class="container mx-auto max-w-5xl text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <span class="bg-blue-600 text-blue-100 text-[10px] uppercase font-bold px-3 py-1 rounded-full tracking-wider">Tahun Ajaran 2026/2027</span>
+                <h1 class="text-3xl md:text-4xl font-extrabold mt-2 mb-2">Penerimaan Peserta Didik Baru (PPDB)</h1>
+                <p class="text-blue-100 text-sm md:text-base">Bergabunglah menjadi bagian dari generasi unggul dan berkarakter di SMAN 1 Nusantara.</p>
+            </div>
+            <a href="#form-pendaftaran" class="bg-white text-blue-900 hover:bg-blue-50 font-bold px-6 py-3 rounded-xl shadow-lg transition text-xs md:text-sm shrink-0">
+                <i class="fa-solid fa-pen-to-square mr-2"></i>Daftar Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- Konten Utama PPDB -->
+    <main class="container mx-auto max-w-5xl px-4 py-12 space-y-16 flex-grow">
+
+        <!-- 1. Jalur Pendaftaran -->
+        <section id="jalur" class="space-y-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-2xl font-bold text-blue-900">Jalur Penerimaan</h2>
+                <p class="text-xs text-slate-600 mt-1">Pilih jalur pendaftaran yang sesuai dengan kualifikasi Calon Peserta Didik Baru (CPDB).</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Jalur Zonasi -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-3">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h3 class="font-bold text-blue-900 text-sm">Jalur Zonasi</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">Diperuntukkan bagi calon siswa yang berdomisili di dalam wilayah zonasi yang ditetapkan.</p>
+                </div>
+
+                <!-- Jalur Prestasi -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-3">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-bold text-blue-900 text-sm">Jalur Prestasi</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">Berdasarkan nilai rapor akademis maupun prestasi kejuaraan non-akademis.</p>
+                </div>
+
+                <!-- Jalur Afirmasi -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-3">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="font-bold text-blue-900 text-sm">Jalur Afirmasi</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">Diperuntukkan bagi peserta didik dari keluarga ekonomi tidak mampu & penyandang disabilitas.</p>
+                </div>
+
+                <!-- Jalur Perpindahan -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                    <div class="w-10 h-10 bg-blue-100 text-blue-900 rounded-lg flex items-center justify-center text-lg font-bold mb-3">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h3 class="font-bold text-blue-900 text-sm">Perpindahan Tugas</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">Bagi calon siswa yang orang tua/walinya mengalami perpindahan tugas dinas resmi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Jadwal & Syarat Berkas -->
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+            
+            <!-- Jadwal Kegiatan -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                <h3 class="text-lg font-bold text-blue-900 border-b border-slate-100 pb-3 flex items-center">
+                    <i class="fa-solid fa-calendar-days text-blue-600 mr-2"></i> Jadwal Pelaksanaan
+                </h3>
+                <ul class="space-y-3 text-xs">
+                    <li class="flex justify-between items-center p-2.5 bg-slate-50 rounded-lg border border-slate-100">
+                        <div>
+                            <span class="font-bold text-slate-800 block">Sosialisasi PPDB</span>
+                            <span class="text-slate-500 text-[11px]">Informasi & Persyaratan</span>
+                        </div>
+                        <span class="font-bold text-blue-900 bg-blue-50 px-2 py-1 rounded">01 - 10 Mei 2026</span>
+                    </li>
+                    <li class="flex justify-between items-center p-2.5 bg-slate-50 rounded-lg border border-slate-100">
+                        <div>
+                            <span class="font-bold text-slate-800 block">Pendaftaran Online</span>
+                            <span class="text-slate-500 text-[11px]">Pengisian Formulir & Berkas</span>
+                        </div>
+                        <span class="font-bold text-blue-900 bg-blue-50 px-2 py-1 rounded">15 - 25 Mei 2026</span>
+                    </li>
+                    <li class="flex justify-between items-center p-2.5 bg-slate-50 rounded-lg border border-slate-100">
+                        <div>
+                            <span class="font-bold text-slate-800 block">Verifikasi Berkas</span>
+                            <span class="text-slate-500 text-[11px]">Pemeriksaan Fisik & Validasi</span>
+                        </div>
+                        <span class="font-bold text-blue-900 bg-blue-50 px-2 py-1 rounded">26 - 30 Mei 2026</span>
+                    </li>
+                    <li class="flex justify-between items-center p-2.5 bg-slate-50 rounded-lg border border-slate-100">
+                        <div>
+                            <span class="font-bold text-slate-800 block">Pengumuman Kelulusan</span>
+                            <span class="text-slate-500 text-[11px]">Hasil Seleksi Resmi</span>
+                        </div>
+                        <span class="font-bold text-emerald-700 bg-emerald-50 px-2 py-1 rounded">05 Juni 2026</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Persyaratan Berkas -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+                <h3 class="text-lg font-bold text-blue-900 border-b border-slate-100 pb-3 flex items-center">
+                    <i class="fa-solid fa-folder-open text-blue-600 mr-2"></i> Persyaratan Dokumen
+                </h3>
+                <ul class="space-y-2.5 text-xs text-slate-700">
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-circle-check text-blue-600 mt-0.5"></i>
+                        <span>Fotokopi/Scan Ijazah SMP/MTs atau Surat Keterangan Lulus (SKL) terlegalisir.</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-circle-check text-blue-600 mt-0.5"></i>
+                        <span>Fotokopi/Scan Kartu Keluarga (KK) yang diterbitkan paling singkat 1 tahun.</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-circle-check text-blue-600 mt-0.5"></i>
+                        <span>Fotokopi/Scan Akta Kelahiran.</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-circle-check text-blue-600 mt-0.5"></i>
+                        <span>Pasfoto berwarna ukuran 3x4 (3 lembar / format JPG).</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <i class="fa-solid fa-circle-check text-blue-600 mt-0.5"></i>
+                        <span>Sertifikat/Piagam Kejuaraan asli (khusus Jalur Prestasi).</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- 3. Formulir Pendaftaran Online -->
+        <section id="form-pendaftaran" class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+            <div class="border-b border-slate-200 pb-4 mb-6">
+                <h2 class="text-2xl font-bold text-blue-900">Formulir Pendaftaran Online</h2>
+                <p class="text-xs text-slate-500 mt-1">Lengkapi data diri calon peserta didik secara benar dan valid.</p>
+            </div>
+
+            <form action="#" method="POST" class="space-y-6">
+                <!-- Data Diri Siswa -->
+                <div class="space-y-4">
+                    <h3 class="text-sm font-bold text-blue-900 uppercase tracking-wide border-l-4 border-blue-900 pl-2">A. Data Calon Siswa</h3>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Lengkap Siswa *</label>
+                            <input type="text" placeholder="Sesuai Akta Kelahiran" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">NISN (Nomor Induk Siswa Nasional) *</label>
+                            <input type="text" placeholder="10 Digit NISN" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Jenis Kelamin *</label>
+                            <select class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                                <option value="">-- Pilih --</option>
+                                <option value="L">Laki-laki</option>
+                                <option value="P">Perempuan</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tempat Lahir *</label>
+                            <input type="text" placeholder="Kota Lahir" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Tanggal Lahir *</label>
+                            <input type="date" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Sekolah Asal (SMP/MTs) *</label>
+                            <input type="text" placeholder="Nama SMP/MTs Asal" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Pilihan Jalur Seleksi *</label>
+                            <select class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                                <option value="zonasi">Jalur Zonasi</option>
+                                <option value="prestasi">Jalur Prestasi</option>
+                                <option value="afirmasi">Jalur Afirmasi</option>
+                                <option value="perpindahan">Jalur Perpindahan Orang Tua</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Orang Tua / Wali -->
+                <div class="space-y-4 pt-4 border-t border-slate-100">
+                    <h3 class="text-sm font-bold text-blue-900 uppercase tracking-wide border-l-4 border-blue-900 pl-2">B. Data Orang Tua / Wali</h3>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Orang Tua / Wali *</label>
+                            <input type="text" placeholder="Nama Lengkap Ayah / Ibu / Wali" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Nomor WhatsApp Aktif *</label>
+                            <input type="tel" placeholder="08xxxxxxxxxx" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Alamat Lengkap Domisili *</label>
+                        <textarea rows="3" placeholder="Jl. Nama Jalan, No. Rumah, RT/RW, Kelurahan, Kecamatan" required class="w-full bg-slate-50 border border-slate-300 rounded-lg px-3 py-2 text-xs focus:outline-none focus:border-blue-600 focus:bg-white transition"></textarea>
+                    </div>
+                </div>
+
+                <!-- Konfirmasi & Submit -->
+                <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <label class="flex items-center space-x-2 text-xs text-slate-600 cursor-pointer">
+                        <input type="checkbox" required class="rounded text-blue-900 focus:ring-blue-600">
+                        <span>Saya menyatakan data yang diisikan adalah benar dan sah.</span>
+                    </label>
+
+                    <button type="submit" class="w-full sm:w-auto bg-blue-900 hover:bg-blue-800 text-white font-bold text-xs px-8 py-3 rounded-lg shadow-md transition">
+                        Kirim Pendaftaran
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-blue-100 mt-auto pt-10 pb-6">
+        <div class="container mx-auto px-4 max-w-5xl grid md:grid-cols-3 gap-8 pb-8 border-b border-blue-900">
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">SMA Negeri 1 Karang Intan</h3>
+                <p class="text-xs text-blue-200 leading-relaxed">
+                    [Isi Alamat Sekolah di sini]<br>
+                    [Kota / Kabupaten, Provinsi]
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Hubungi Kami</h3>
+                <ul class="text-xs space-y-2">
+                    <li><i class="fa-solid fa-phone mr-2 text-blue-400"></i> [Nomor Telepon]</li>
+                    <li><i class="fa-solid fa-envelope mr-2 text-blue-400"></i> [Email Resmi]</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-base mb-3">Ikuti Kami</h3>
+                <div class="flex space-x-3 text-lg">
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 bg-blue-900 hover:bg-blue-800 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-blue-400 pt-6">
+            &copy; 2026 SMAN 1 Karang Intan. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
